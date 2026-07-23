@@ -40,13 +40,13 @@ Hands-on development of Classification and Regression models — data cleaning, 
 
 ## 🎓 Education
 
-- **2025–2026** — Practical Software Engineering, AI Specialization Track — Ministry of Labor (MAHAT)
-- **Kama Tech** — Operating Systems, Algorithms, Data Structures, Graphs, Discrete Mathematics, Linear Algebra, Statistics & Probability, Information Systems Analysis, Machine Learning & Deep Learning
-- Software & Cyber Engineering (8–10 units) — Ministry of Education
+2025 - 2026: Practical Software Engineering | AI Specialization (Ministry of Education)
+2021 - 2024: Software Engineering & Cyber Security (Ministry of Education, 8-10 units)
+Kamatech Advanced Courses: Deep Learning, Machine Learning, Data Structures, Algorithms, Linear Algebra, Statistics, Operating Systems, Information Systems Analysis.
 
 ---
 
 ## 📬 Connect
 
-- **LinkedIn:** [add your link here]
+📧 er0533176@gmail.com
 - **GitHub Org:** [smart-task-manager](https://github.com/smart-task-manager)
