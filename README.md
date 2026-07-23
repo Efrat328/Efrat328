@@ -37,12 +37,10 @@ Hands-on development of Classification and Regression models — data cleaning, 
 *Tech:* Python · Scikit-learn · Jupyter · NumPy · Pandas · Matplotlib · OpenCV
 
 ---
-
-## 🎓 Education
-
-2025 - 2026: Practical Software Engineering | AI Specialization (Ministry of Education)
-2021 - 2024: Software Engineering & Cyber Security (Ministry of Education, 8-10 units)
-Kamatech Advanced Courses: Deep Learning, Machine Learning, Data Structures, Algorithms, Linear Algebra, Statistics, Operating Systems, Information Systems Analysis.
+🎓 Education
+2025 - 2026: Practical Software Engineering | AI Specialization Track (Ministry of Labor – MAHAT)
+2021 - 2024: Software & Cyber Engineering (8-10 units), Ministry of Education — Kahana High School, external exams via Sa'ad Institute
+Kama Tech Advanced Courses: Deep Learning, Machine Learning, Data Structures, Algorithms, Linear Algebra, Statistics & Probability, Operating Systems, Discrete Mathematics, Information Systems Analysis.
 
 ---
 
